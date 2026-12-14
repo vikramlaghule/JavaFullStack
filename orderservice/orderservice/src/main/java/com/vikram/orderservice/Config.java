@@ -8,7 +8,7 @@ import org.springframework.web.client.RestTemplate;
 public class Config {
 
 	@Bean
-	public RestTemplate getrest()
+	 RestTemplate getrest()
 	{
 		
 		RestTemplate rest=new RestTemplate();

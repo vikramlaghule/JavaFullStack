@@ -51,9 +51,7 @@ class User {
 		this.useremmail = useremmail;
 	}
 	
-	
-	
-	
+
 }
 
 
