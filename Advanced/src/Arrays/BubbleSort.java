@@ -1,3 +1,6 @@
+package Arrays;
+
+
 import java.util.*;
 
 // Question: Sort an array using bubble sort

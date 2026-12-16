@@ -1,4 +1,5 @@
-import java.util.*;
+package Arrays;
+
 
 // Question: Binary search in a sorted array
 public class BinarySearch {

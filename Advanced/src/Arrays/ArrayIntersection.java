@@ -1,3 +1,4 @@
+package Arrays;
 import java.util.*;
 
 // Question: Find common elements of two arrays
