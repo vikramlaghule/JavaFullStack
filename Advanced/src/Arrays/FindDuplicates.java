@@ -1,4 +1,4 @@
-import java.util.*;
+package Arrays;
 import java.util.*;
 
 // Question: Find duplicate elements in an array

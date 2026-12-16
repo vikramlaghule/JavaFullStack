@@ -1,4 +1,4 @@
-import java.util.*;
+package Arrays;
 
 // Question: Find the largest element in an array
 public class LargestElement {
